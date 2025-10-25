@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parque Lagoa do Guapé</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Fontes -->
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-storage-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Parque Lagoa do Guapé">
+            <h1>Parque Lagoa do Guapé</h1>
+        </div>
+        <nav>
+            <a href="#home">🌱 Início</a>
+            <a href="#trilhas">🌳 Trilhas</a>
+            <a href="#arvores">🌿 Árvores</a>
+            <a href="#quiz">🎮 Quiz</a>
+            <a href="#contato">📩 Contato</a>
+            <a href="admin.html" class="btn-admin">🔑 Admin</a>
+        </nav>
+    </header>
+
+    <section id="home" class="banner">
+        <div class="banner-content">
+            <h2>Bem-vindo ao Parque Municipal Luiz Balboni 🌿</h2>
+            <p>Descubra as maravilhas da <b>Mata Atlântica</b> com histórias, imagens e curiosidades sobre as árvores do nosso parque!</p>
+            <a href="#trilhas" class="btn">🌳 Explorar Trilhas</a>
+        </div>
+    </section>
+
+    <section id="trilhas" class="trilhas">
+        <div class="container">
+            <h2>🌱 Trilhas Educativas</h2>
+            <p class="sub-text">Conheça nossas trilhas temáticas e descubra as árvores mais incríveis do parque!</p>
+            
+            <div class="trilhas-grid">
+                <div class="trilha-card">
+                    <div class="trilha-icon">🌳</div>
+                    <h3>Trilha das Árvores Gigantes</h3>
+                    <p>Descubra as árvores mais altas e antigas do parque, verdadeiros guardiões da floresta!</p>
+                    <a href="#arvores" class="btn-trilha">Explorar</a>
+                </div>
+                
+                <div class="trilha-card">
+                    <div class="trilha-icon">🌸</div>
+                    <h3>Trilha das Flores</h3>
+                    <p>Conheça as árvores que florescem nas diferentes estações, colorindo nosso parque!</p>
+                    <a href="#arvores" class="btn-trilha">Explorar</a>
+                </div>
+                
+                <div class="trilha-card">
+                    <div class="trilha-icon">🦜</div>
+                    <h3>Trilha dos Pássaros</h3>
+                    <p>Árvores que são casa e alimento para os pássaros que vivem em nosso parque!</p>
+                    <a href="#arvores" class="btn-trilha">Explorar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="arvores" class="arvores-destaque">
+        <div class="container">
+            <h2>🌿 Árvores em Destaque</h2>
+            <p class="sub-text">Conheça algumas das árvores mais especiais do nosso parque!</p>
+            
+            <div class="arvores-destaque-grid">
+                <div class="arvore-destaque">
+                    <div class="arvore-imagem">
+                        <img src="images/ipe-amarelo.png" alt="Ipê Amarelo">
+                    </div>
+                    <div class="arvore-info">
+                        <h3>Ipê Amarelo</h3>
+                        <p>O Ipê Amarelo é uma árvore nativa da Mata Atlântica que floresce no inverno, cobrindo-se de belas flores amarelas. Sua madeira é muito resistente e suas flores atraem abelhas e pássaros.</p>
+                        <div class="arvore-curiosidade">
+                            <span>💡 Curiosidade:</span> Cada flor do Ipê dura apenas um dia, mas a árvore inteira fica florida por várias semanas!
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="arvore-destaque">
+                    <div class="arvore-imagem">
+                        <img src="images/jequitiba-rosa.png" alt="Jequitibá Rosa">
+                    </div>
+                    <div class="arvore-info">
+                        <h3>Jequitibá Rosa</h3>
+                        <p>O Jequitibá Rosa é uma das maiores árvores da Mata Atlântica, podendo atingir até 50 metros de altura. É considerada uma árvore símbolo do Brasil e pode viver por mais de 500 anos!</p>
+                        <div class="arvore-curiosidade">
+                            <span>💡 Curiosidade:</span> O tronco do Jequitibá pode ter mais de 3 metros de diâmetro - é preciso várias pessoas de mãos dadas para abraçá-lo!
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="arvore-destaque">
+                    <div class="arvore-imagem">
+                        <img src="images/pau-brasil.png" alt="Pau-Brasil">
+                    </div>
+                    <div class="arvore-info">
+                        <h3>Pau-Brasil</h3>
+                        <p>O Pau-Brasil é a árvore que deu nome ao nosso país! Sua madeira era muito valorizada no passado por produzir um corante vermelho. Hoje é uma espécie protegida e símbolo da nossa nação.</p>
+                        <div class="arvore-curiosidade">
+                            <span>💡 Curiosidade:</span> As flores do Pau-Brasil têm pétalas amarelas com uma mancha vermelha, lembrando as cores da nossa bandeira!
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="todas-arvores">
+                <h3>Quer conhecer todas as árvores do parque?</h3>
+                <p>Explore nossa coleção completa com informações detalhadas sobre cada espécie!</p>
+                <div class="arvores-container" id="arvoresContainer">
+                    <!-- Carregado via Firebase -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>🌍 Parque Lagoa do Guapé &copy; 2025 - Educação Ambiental Infantil</p>
+            <p>Um espaço para aprender, brincar e amar a natureza!</p>
+        </div>
+    </footer>
+</body>
+</html>
